@@ -1,6 +1,6 @@
 # Propagation of supernova neutrinos in a dark medium
 
-Reproduce Figures 2–4 of the paper by arxiv:2612.XXXXX. The scripts compute the maps directly from the Einasto halo model. No input files are needed.
+Reproduce Figures 2–4 of the paper arxiv:2612.XXXXX. The scripts compute the maps directly from the Einasto halo model. No input files are needed.
 
 ## Run
 
