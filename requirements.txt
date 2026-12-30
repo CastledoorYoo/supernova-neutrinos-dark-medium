@@ -1,0 +1,6 @@
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.8
+# Match Matplotlib's contour and font rendering in the paper.
+contourpy==1.3.3
+fonttools==4.62.1
